@@ -1,0 +1,6 @@
+{
+  "name": "Twenty-Six & Thriving - Birthday Celebration",
+  "description": "An interactive, elegant 26th birthday celebration experience with candle blowout, party planning, guest wishes, vision board, and AI toast generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
